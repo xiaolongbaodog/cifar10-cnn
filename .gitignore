@@ -1,0 +1,15 @@
+# IDE (PyCharm)
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 训练产物（main.py / pretrained_resnet18.py 运行生成）
+runs/
+mynet/
+*.pt
+*.pth
+
+# 数据集（torchvision 会在 download=True 时自动下载到 ./data）
+data/
